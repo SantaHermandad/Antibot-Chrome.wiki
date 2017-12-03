@@ -1,6 +1,6 @@
-Пока мне жалко 5$ и времени на [регистрацию](https://chrome.google.com/webstore/developer/dashboard) в Google Market установка врукопашную:
+_Пока мне жалко 5$ и времени на [регистрацию](https://chrome.google.com/webstore/developer/dashboard) в Google Market установка врукопашную:_
 
-### 1. Скачать [Antibot-Chrome.crx](https://github.com/SantaHermandad/Antibot-Chrome/releases/download/0.1/Antibot-Chrome.crx) со [страницы](https://github.com/SantaHermandad/Antibot-Chrome/releases) релиза.
+### 1. Скачать [Antibot-Chrome.crx](https://github.com/SantaHermandad/Antibot-Chrome/releases/download/0.1/Antibot-Chrome.crx)
 
 ### 2. Сhrome Настройка -> Дополнительные инструменты -> Расширения
 ![Настройка -> Дополнительные инструменты -> Расширения ](https://lh3.googleusercontent.com/nByJVwAw4BcBtedHatyJiqfwE2pNCOno0pk95uZ3Z2GzPAmKlJzxhVzlHnhI38QkDwvbi1Hr14cbwNHkKNwetGQxVheW3P92ASXKu6eki9dMSrEJdQwerJpAGcQuf9sJa9K8rdnG7o7MfJKh5D7CGTTsjqNx-uLr4OxojBauwd0cv59pvrPm_soAg_uHy8iL_EzPGyXbSnG3_x9dQtqNgCAIO_JsQPME3mfLfPlWUqTNeWfQDHIwknSeSL95uVJvwrDTw3KRwFdFzxdeyv2JJStPTmapjrixEKIup6Yd_1Wf7n-b2BsP3VWWt4G0bvys09IKut0XyANx0PYibjKy896OlByDMpTuKkcbYsBcrtieI117CyqZzkT5QeLMRMxAvAwwIpIYweLgeoWHa9XNIF0Y4t8EaT-8gWv19GZV43O7-FLpgfcs6Bd6wzaG-3EG-lQB8jq1uUeOTPGQGsWC653vl2nbgveMJJblkGl2cZAe5MS4Cub3KI5LabORBXdqQRvQKBQyGpNAqmTCjai9wdf6MBoa8zXYxHd8nfO3FZ2dDeSlqUOtrzHgboUsaNwAoM-0G2L7nupJeWU8S7Jt1rPwJaQLDz06MqtVgVTn=w825-h457-no)
