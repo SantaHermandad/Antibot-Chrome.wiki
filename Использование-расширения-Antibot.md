@@ -5,4 +5,4 @@
 
 
 ***
-### 
+### [Назад](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
