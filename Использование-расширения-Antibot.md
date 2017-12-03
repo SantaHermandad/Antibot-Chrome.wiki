@@ -5,3 +5,4 @@
 
 ***
 ### [Назад](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
+### [Как поставить](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
