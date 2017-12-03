@@ -1,4 +1,4 @@
-_Пока мне жалко 5$ и времени на [регистрацию](https://chrome.google.com/webstore/developer/dashboard) в Google Market установка врукопашную:_
+_Пока мне жалко 5$ :dollar: и времени на [регистрацию](https://chrome.google.com/webstore/developer/dashboard) в Google Market установка врукопашную:_
 
 ### 1. Скачать [Antibot-Chrome.crx](https://github.com/SantaHermandad/Antibot-Chrome/releases/download/0.1/Antibot-Chrome.crx)
 
