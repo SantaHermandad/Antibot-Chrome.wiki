@@ -1,0 +1,1 @@
+[:arrow_down: ](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
