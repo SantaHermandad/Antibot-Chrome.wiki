@@ -3,5 +3,5 @@
 Для начала автоматизируем это, путём добавления такого пункта в контекстное меню Chrome.
 
 
-## [Использование расширения Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Использование-расширения-Antibot)
-## [Установка расширения Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
+## [Использование Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Использование-расширения-Antibot)
+## [Установка Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
