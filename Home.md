@@ -1,6 +1,6 @@
 
 
-# [Установка расширения Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
+## [Установка расширения Antibot](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
 
 
 
