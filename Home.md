@@ -2,6 +2,7 @@
 
 Для начала автоматизируем это, путём добавления такого пункта в контекстное меню Chrome.
 
+Antibot [в интернет магазине Chrome](https://chrome.google.com/webstore/detail/antibot-chrome/ifaienmcnolddingmbggbgkajkmmndbh?hl=ru)
 
 ## [Использование](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Использование-расширения-Antibot)
 ## [Установка](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Установка-расширения-Antibot)
