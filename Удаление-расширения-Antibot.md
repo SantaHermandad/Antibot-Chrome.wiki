@@ -2,4 +2,4 @@
 ![Правой кнопкой мыши на значок расширения и выбрать пункт "удалить"](https://image.ibb.co/iWbrnw/ver1_Screenshot_7.png)
 
 ***
-### [Назад](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
+### [Главная страница](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
