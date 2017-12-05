@@ -4,7 +4,7 @@
 ### 2. Подтвердить
 ![Подтвердить установку](https://image.ibb.co/dekj7w/ver1_Screenshot_3.png)
 
-### [Можно пользоваться](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Использование-расширения-Antibot)
+### 3. [Можно пользоваться](https://github.com/SantaHermandad/Antibot-Chrome/wiki/Использование-расширения-Antibot)
 
 ***
-### [Назад](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
+### [Главная страница](https://github.com/SantaHermandad/Antibot-Chrome/wiki)
