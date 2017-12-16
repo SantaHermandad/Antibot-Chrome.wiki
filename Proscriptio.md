@@ -42,7 +42,12 @@
 * *Ашот Котов* Дата регистрации: 4 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * *M B* Дата регистрации: 16 окт. 2011 г.
+###  20 октября 2017
 * *[Дмитрий Иваненко](https://www.youtube.com/channel/UCclE-7GnBLXx7wEMERZ4Ccw/about)* Дата регистрации: 20 окт. 2017 г*
+* *[V V](https://www.youtube.com/channel/UCE71au6pB-tyhl2WKQnPpOw/about)* Дата регистрации: 20 окт. 2017 г. 
+* *[Даниил ТефФфтель](https://www.youtube.com/channel/UCWuVz-K3QdIp5JtDCW-pX3A/about)* Дата регистрации: 20 окт. 2017 г.
+*  [*Славик КПСС*](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about) Дата регистрации: 20 окт. 2017 г.
+***
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
 ## Ноябрь 2017
 * *Blef* Дата регистрации: 12 нояб. 2017 г.
