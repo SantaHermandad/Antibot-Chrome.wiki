@@ -34,6 +34,7 @@
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
 ## Август 2017
+* [*Игорь Сергеев*](https://www.youtube.com/channel/UCx_y40DbL4SGnWSJrtjIASA/about) Дата регистрации: 25 авг. 2017 г.
 ## Сентябрь 2017
 * *[Nikitos](https://www.youtube.com/channel/UCXoZmMN1dVjv4q9y27WsU8Q/about)* Дата регистрации: 1 сент. 2017 г.
 * *Mariana Larionova* Дата регистрации: 2 сент. 2017 г.
