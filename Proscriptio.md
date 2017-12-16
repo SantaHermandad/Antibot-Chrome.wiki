@@ -12,12 +12,14 @@
 * *Отец Русской демократии* Дата регистрации: 21 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
+* [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
 # Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *lipovajagolova* Дата регистрации: 2 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
+* [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * *populizmizi* Дата регистрации: 12 июл. 2017 г.
@@ -25,6 +27,7 @@
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
+* [*Farfengen*](https://www.youtube.com/channel/UCHMbLILknSU4uHOSqm_GYNQ/about) Дата регистрации: 13 июл. 2017 г.
 * *Иннах* Дата регистрации: 13 июл. 2017 г.
 * [*Бродяга Шатун*](https://www.youtube.com/channel/UCFTIHwfCiNzpeZGsFg2V0vg/about) Дата регистрации: 13 июл. 2017 г.
 * *Сальные Слезы* Дата регистрации: 13 июл. 2017 г.
