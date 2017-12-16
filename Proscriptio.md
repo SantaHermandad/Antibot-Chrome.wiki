@@ -16,7 +16,7 @@
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *lipovajagolova* Дата регистрации: 2 июл. 2017 г.
-* *KehrriBrehdshou* Дата регистрации: 2 июл. 2017 г.
+* [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * *populizmizi* Дата регистрации: 12 июл. 2017 г.
@@ -58,7 +58,8 @@
 ***
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
 ## Ноябрь 2017
-* *Blef* Дата регистрации: 12 нояб. 2017 г.
+* [*Blef*](https://www.youtube.com/channel/UCRHqSsO-rY3vCrKk6k4-lhA/about) Дата регистрации: 12 нояб. 2017 г.
+* [*Slonik Ky*](https://www.youtube.com/channel/UCPlrrqbBrLHRTUF8UOk3Lnw/about) Дата регистрации: 12 нояб. 2017 г.
 * *Секта Верующих В Выборы* Дата регистрации: 15 нояб. 2017 г.
 * *Судья Дредд* Дата регистрации: 19 нояб. 2017 г.
 * *Славик Карелин* Дата регистрации: 19 нояб. 2017 г.
