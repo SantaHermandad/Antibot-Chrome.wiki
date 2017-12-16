@@ -43,12 +43,14 @@
 * [*Santamen*](https://www.youtube.com/channel/UCd_Wf0gX9-QJZhYfN7YMOoQ/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
+* [*ПростоЛось*](https://www.youtube.com/channel/UCprQijityIxFus-A57innTw/about) Дата регистрации: 17 июл. 2017 г.
 # Август 2017
 * [*Игорь Сергеев*](https://www.youtube.com/channel/UCx_y40DbL4SGnWSJrtjIASA/about) Дата регистрации: 25 авг. 2017 г.
 # Сентябрь 2017
 * *[Nikitos](https://www.youtube.com/channel/UCXoZmMN1dVjv4q9y27WsU8Q/about)* Дата регистрации: 1 сент. 2017 г.
 * *Mariana Larionova* Дата регистрации: 2 сент. 2017 г.
 * *виртуоз* Дата регистрации: 7 сент. 2017 г.
+* [*MDK*](https://www.youtube.com/channel/UCBxQNM_BTQfGeLioHid83vw/about) Дата регистрации: 19 сент. 2017 г
 # Октябрь 2017
 * [*Вася Новиков*](https://www.youtube.com/channel/UCl4QTlBxaQ_o5EbonNz9Yxw/about) Дата регистрации: 2 окт. 2017 г.
 * *Ашот Котов* Дата регистрации: 4 окт. 2017 г.
