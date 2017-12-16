@@ -37,6 +37,7 @@
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
+* [*Santamen*](https://www.youtube.com/channel/UCd_Wf0gX9-QJZhYfN7YMOoQ/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
 # Август 2017
