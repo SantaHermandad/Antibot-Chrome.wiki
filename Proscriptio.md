@@ -6,6 +6,7 @@
 # Март 2017
 * *Vladimir Kalabushkin* Дата регистрации: 16 мар. 2017 г.
 # Июнь 2017
+* [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * [*Welcome to Cyprus*](https://www.youtube.com/channel/UC8_g1H_friPaOEHNbzw407Q/about) Дата регистрации: 20 июн. 2017 г.
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
@@ -19,7 +20,6 @@
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *lipovajagolova* Дата регистрации: 2 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
-* [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * *populizmizi* Дата регистрации: 12 июл. 2017 г.
