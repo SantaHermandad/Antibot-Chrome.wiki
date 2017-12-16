@@ -5,13 +5,13 @@
 * *[Александр Невзоров](https://www.youtube.com/channel/UCjHDWr8yicm7H0HOwjKoIhA/about)* Дата регистрации: 12 февр. 2017 г.
 # Март 2017
 * *Vladimir Kalabushkin* Дата регистрации: 16 мар. 2017 г.
-## Июнь 2017
+# Июнь 2017
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
 * *Отец Русской демократии* Дата регистрации: 21 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
-## Июль 2017
+# Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *lipovajagolova* Дата регистрации: 2 июл. 2017 г.
@@ -39,13 +39,13 @@
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
-## Август 2017
+# Август 2017
 * [*Игорь Сергеев*](https://www.youtube.com/channel/UCx_y40DbL4SGnWSJrtjIASA/about) Дата регистрации: 25 авг. 2017 г.
-## Сентябрь 2017
+# Сентябрь 2017
 * *[Nikitos](https://www.youtube.com/channel/UCXoZmMN1dVjv4q9y27WsU8Q/about)* Дата регистрации: 1 сент. 2017 г.
 * *Mariana Larionova* Дата регистрации: 2 сент. 2017 г.
 * *виртуоз* Дата регистрации: 7 сент. 2017 г.
-## Октябрь 2017
+# Октябрь 2017
 * *Ашот Котов* Дата регистрации: 4 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * *M B* Дата регистрации: 16 окт. 2011 г.
@@ -56,7 +56,7 @@
 * *[Славик КПСС](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about)* Дата регистрации: 20 окт. 2017 г.
 ***
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
-## Ноябрь 2017
+# Ноябрь 2017
 * [*Blef*](https://www.youtube.com/channel/UCRHqSsO-rY3vCrKk6k4-lhA/about) Дата регистрации: 12 нояб. 2017 г.
 * [*Slonik Ky*](https://www.youtube.com/channel/UCPlrrqbBrLHRTUF8UOk3Lnw/about) Дата регистрации: 12 нояб. 2017 г.
 * *Секта Верующих В Выборы* Дата регистрации: 15 нояб. 2017 г.
