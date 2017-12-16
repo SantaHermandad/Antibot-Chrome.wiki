@@ -46,7 +46,7 @@
 * *[Дмитрий Иваненко](https://www.youtube.com/channel/UCclE-7GnBLXx7wEMERZ4Ccw/about)* Дата регистрации: 20 окт. 2017 г*
 * *[V V](https://www.youtube.com/channel/UCE71au6pB-tyhl2WKQnPpOw/about)* Дата регистрации: 20 окт. 2017 г. 
 * *[Даниил ТефФфтель](https://www.youtube.com/channel/UCWuVz-K3QdIp5JtDCW-pX3A/about)* Дата регистрации: 20 окт. 2017 г.
-*  [*Славик КПСС*](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about) Дата регистрации: 20 окт. 2017 г.
+* *[Славик КПСС](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about)* Дата регистрации: 20 окт. 2017 г.
 ***
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
 ## Ноябрь 2017
