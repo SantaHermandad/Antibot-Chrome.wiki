@@ -111,7 +111,6 @@
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
 * [*Зарубежный Мальборо*](https://www.youtube.com/channel/UC1YQN9KkLSglBCFEa0gGoAQ/about) Дата регистрации: 12 окт. 2017 г.
-* *M B* Дата регистрации: 16 окт. 2011 г. 
 ####  20 октября 2017 :exclamation:
 * *[Дмитрий Иваненко](https://www.youtube.com/channel/UCclE-7GnBLXx7wEMERZ4Ccw/about)* Дата регистрации: 20 окт. 2017 г
 * *[V V](https://www.youtube.com/channel/UCE71au6pB-tyhl2WKQnPpOw/about)* Дата регистрации: 20 окт. 2017 г. 
