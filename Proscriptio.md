@@ -5,6 +5,7 @@
 * *[Александр Невзоров](https://www.youtube.com/channel/UCjHDWr8yicm7H0HOwjKoIhA/about)* Дата регистрации: 12 февр. 2017 г.
 # Март 2017
 * *Vladimir Kalabushkin* Дата регистрации: 16 мар. 2017 г.
+* [*не зовут не званный*](https://www.youtube.com/channel/UC7JXciVGxOmVXFmebqHp95A/about)  Дата регистрации: 30 мар. 2017 г.
 # Июнь 2017
 * [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * [*AkcentOne*](https://www.youtube.com/channel/UCQnqnzIyL4zX-tJdcALy8oQ/about) Дата регистрации: 10 июн. 2017 г.
