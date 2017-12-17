@@ -24,7 +24,7 @@
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * *populizmizi* Дата регистрации: 12 июл. 2017 г.
-###  13 июля 2017
+**13 июля 2017**
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
@@ -41,7 +41,7 @@
 * *ЧЕРЕПОВЕЦ* Дата регистрации: 13 июл. 2017 г.
 ***
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
-###  17 июля 2017
+**17 июля 2017**
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
