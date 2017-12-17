@@ -38,6 +38,7 @@
 * [*Бродяга Шатун*](https://www.youtube.com/channel/UCFTIHwfCiNzpeZGsFg2V0vg/about) Дата регистрации: 13 июл. 2017 г.
 * *Сальные Слезы* Дата регистрации: 13 июл. 2017 г.
 * [*Красота Момента*](https://www.youtube.com/channel/UCW28lWDFE9DsEYmcVSmuMrQ/about) Дата регистрации: 13 июл. 2017 г.
+* [*Зманенитый Крест Доминика Туретта*](https://www.youtube.com/channel/UCp8LMliTT6zzPDEWaB44SRA/about) Дата регистрации: 13 июл. 2017 г.
 * *Free CHEESe* Дата регистрации: 13 июл. 2017 г.
 * [*Николай ШУСТРЫЙ*](https://www.youtube.com/channel/UC7GFtdx86RjyRxFptEzdaPw/about) Дата регистрации: 13 июл. 2017 г.
 * *Вовсе НЕ Разин* Дата регистрации: 13 июл. 2017 г.
