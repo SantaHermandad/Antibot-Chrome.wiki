@@ -26,6 +26,7 @@
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
 * [*Holly Trolly*](https://www.youtube.com/channel/UCXJpRdMXedMWlkM5nhTIJ2Q/about) Дата регистрации: 30 июн. 2017 г.
+* [*Mad Deer*](https://www.youtube.com/channel/UCPHZfQOSL6k__AVbhKmFQrA/about) Дата регистрации: 30 июн. 2017 г.
 # Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 * [*minikren*](https://www.youtube.com/channel/UCu-txtvC2lR8R5FCUmMeBIQ/about) Дата регистрации: 1 июл. 2017 г.
@@ -38,6 +39,7 @@
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * [*Стивен Кинг*](https://www.youtube.com/channel/UCnwA9JJe0_BolKy-OH1avUQ/about) Дата регистрации: 5 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
+* [*Опоссум Великолепный*](https://www.youtube.com/channel/UCYvMZ8CWant6BNF5uqZPpdw/about) Дата регистрации: 8 июл. 2017 г.
 * [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 * [*sorvigolova*](https://www.youtube.com/channel/UCeUFAkB6BGOutJFJ5m0ffQg/about) Дата регистрации: 10 июл. 2017 г.
 #### 13 июля 2017 :exclamation::exclamation:
@@ -98,6 +100,7 @@
 * [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
 * [*Bender*](https://www.youtube.com/channel/UCaaukze59MjeMRRf9EXqnyw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Ашот Котов*](https://www.youtube.com/channel/UCKxJ8yMzySh09HO05CblG3A/about) Дата регистрации: 4 окт. 2017 г.
+* [*Брат Иллюминат*](https://www.youtube.com/channel/UCdc4PtMpljMnL9ANmOjU_RA/about) Дата регистрации: 4 окт. 2017 г.
 * [*Sarang Moon Base*](https://www.youtube.com/channel/UC3MQ6ky-54kmxuG-O7wsHRw/about) Дата регистрации: 8 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
