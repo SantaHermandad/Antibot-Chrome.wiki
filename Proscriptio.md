@@ -23,6 +23,7 @@
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
+* [*Holly Trolly*](https://www.youtube.com/channel/UCXJpRdMXedMWlkM5nhTIJ2Q/about) Дата регистрации: 30 июн. 2017 г.
 # Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 #### 2 июля 2017
@@ -53,7 +54,7 @@
 * [*Зманенитый Крест Доминика Туретта*](https://www.youtube.com/channel/UCp8LMliTT6zzPDEWaB44SRA/about) Дата регистрации: 13 июл. 2017 г.
 * *Free CHEESe* Дата регистрации: 13 июл. 2017 г.
 * [*Николай ШУСТРЫЙ*](https://www.youtube.com/channel/UC7GFtdx86RjyRxFptEzdaPw/about) Дата регистрации: 13 июл. 2017 г.
-* *Вовсе НЕ Разин* Дата регистрации: 13 июл. 2017 г.
+* [*Вовсе НЕ Разин*](https://www.youtube.com/channel/UCFxzpAbuAHVzZXIXu7X0ycA/about) Дата регистрации: 13 июл. 2017 г.
 * *ОСТЕРЕГАЙТЕСЬ НавальТРОНОВ* Дата регистрации: 13 июл. 2017 г.
 * *ПАЧЕТНЫЙ ПАЛАТЕНЧИК* Дата регистрации: 13 июл. 2017 г.
 * *FAUST* Дата регистрации: 13 июл. 2017 г.
@@ -89,12 +90,13 @@
 # Октябрь 2017
 * [*Вася Новиков*](https://www.youtube.com/channel/UCl4QTlBxaQ_o5EbonNz9Yxw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
-* *Ашот Котов* Дата регистрации: 4 окт. 2017 г.
+* [*Ашот Котов*](https://www.youtube.com/channel/UCKxJ8yMzySh09HO05CblG3A/about) Дата регистрации: 4 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
-* *M B* Дата регистрации: 16 окт. 2011 г.
+* [*Зарубежный Мальборо*](https://www.youtube.com/channel/UC1YQN9KkLSglBCFEa0gGoAQ/about) Дата регистрации: 12 окт. 2017 г.
+* *M B* Дата регистрации: 16 окт. 2011 г. 
 ###  20 октября 2017
-* *[Дмитрий Иваненко](https://www.youtube.com/channel/UCclE-7GnBLXx7wEMERZ4Ccw/about)* Дата регистрации: 20 окт. 2017 г*
+* *[Дмитрий Иваненко](https://www.youtube.com/channel/UCclE-7GnBLXx7wEMERZ4Ccw/about)* Дата регистрации: 20 окт. 2017 г
 * *[V V](https://www.youtube.com/channel/UCE71au6pB-tyhl2WKQnPpOw/about)* Дата регистрации: 20 окт. 2017 г. 
 * *[Даниил ТефФфтель](https://www.youtube.com/channel/UCWuVz-K3QdIp5JtDCW-pX3A/about)* Дата регистрации: 20 окт. 2017 г.
 * *[Славик КПСС](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about)* Дата регистрации: 20 окт. 2017 г.
@@ -107,3 +109,5 @@
 * *Судья Дредд* Дата регистрации: 19 нояб. 2017 г.
 * *Славик Карелин* Дата регистрации: 19 нояб. 2017 г.
 * [*Незнайка Российский*](https://www.youtube.com/channel/UCumdZ4jqLKuO8LLnqH72jwg/about) Дата регистрации: 20 нояб. 2017 г.
+# Декабрь 2017
+* [*Father's Son*](https://www.youtube.com/channel/UCKB6ua9r6KWQVTzcmT_yMuQ/about) Дата регистрации: 4 дек. 2017 г.
