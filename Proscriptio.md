@@ -6,6 +6,8 @@
 # Март 2017
 * *Vladimir Kalabushkin* Дата регистрации: 16 мар. 2017 г.
 * [*не зовут не званный*](https://www.youtube.com/channel/UC7JXciVGxOmVXFmebqHp95A/about)  Дата регистрации: 30 мар. 2017 г.
+# Апрель 2017
+* [*Русские Традиции*](https://www.youtube.com/channel/UCEe64p4APPk5p4Zos8rXsPQ/about) Дата регистрации: 9 апр. 2017 г.
 # Май 2017
 * [*Олег Сидоренко*](https://www.youtube.com/channel/UCarzagmULe8rEKkpR5cvgKw/about) Дата регистрации: 23 мая 2017 г.
 # Июнь 2017
