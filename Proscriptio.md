@@ -39,12 +39,13 @@
 * [*kachajprava*](https://www.youtube.com/channel/UCWm-D4s8LfEYsFO0d9n_46A/about) Дата регистрации: 2 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 #### 4-12 июля 2017
-* *Samuel* Дата регистрации: 4 июл. 2017 г.
+* [*Samuel*](https://www.youtube.com/channel/UCztCXWJ2Zb0c_DB4tBFB8dQ/about) Дата регистрации: 4 июл. 2017 г.
 * [*Стивен Кинг*](https://www.youtube.com/channel/UCnwA9JJe0_BolKy-OH1avUQ/about) Дата регистрации: 5 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * [*Опоссум Великолепный*](https://www.youtube.com/channel/UCYvMZ8CWant6BNF5uqZPpdw/about) Дата регистрации: 8 июл. 2017 г.
-* [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
+* [*Гена Огненный*](https://www.youtube.com/channel/UCPBEaf5dV09AvfnZnfzKISQ/about) Дата регистрации: 10 июл. 2017 г.
 * [*sorvigolova*](https://www.youtube.com/channel/UCeUFAkB6BGOutJFJ5m0ffQg/about) Дата регистрации: 10 июл. 2017 г.
+* [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 #### 13 июля 2017 :exclamation::exclamation:
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Alex Analnii*](https://www.youtube.com/channel/UCJvHxp111jwrPHZyOQPDREw/about) Дата регистрации: 13 июл. 2017 г.
