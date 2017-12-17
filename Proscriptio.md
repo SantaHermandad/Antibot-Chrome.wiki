@@ -45,6 +45,7 @@
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
 * [*Santamen*](https://www.youtube.com/channel/UCd_Wf0gX9-QJZhYfN7YMOoQ/about) Дата регистрации: 17 июл. 2017 г.
+* [*Variant*](https://www.youtube.com/channel/UCGdVGqchxEUwLTB53LOrflg/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
 * [*ПростоЛось*](https://www.youtube.com/channel/UCprQijityIxFus-A57innTw/about) Дата регистрации: 17 июл. 2017 г.
@@ -74,5 +75,4 @@
 * *Секта Верующих В Выборы* Дата регистрации: 15 нояб. 2017 г.
 * *Судья Дредд* Дата регистрации: 19 нояб. 2017 г.
 * *Славик Карелин* Дата регистрации: 19 нояб. 2017 г.
-
-
+* [*Незнайка Российский*](https://www.youtube.com/channel/UCumdZ4jqLKuO8LLnqH72jwg/about) Дата регистрации: 20 нояб. 2017 г.
