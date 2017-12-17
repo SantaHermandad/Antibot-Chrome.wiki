@@ -7,6 +7,7 @@
 * *Vladimir Kalabushkin* Дата регистрации: 16 мар. 2017 г.
 # Июнь 2017
 * [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
+* [*Джедай Новой Республики*](https://www.youtube.com/channel/UCTY9Q6V5NZy_DddcKo7uoOQ/about) Дата регистрации: 11 июн. 2017 г.
 * [*Welcome to Cyprus*](https://www.youtube.com/channel/UC8_g1H_friPaOEHNbzw407Q/about) Дата регистрации: 20 июн. 2017 г.
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
