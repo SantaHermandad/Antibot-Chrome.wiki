@@ -23,6 +23,7 @@
 * [*Сергей Любимов*](https://www.youtube.com/channel/UCEru1XWBZFb6e5Dxh9GDsBw/about) Дата регистрации: 20 июн. 2017 г.
 #### 21-30 июня 2017
 * [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
+* [*ПУТЧ Димона*](https://www.youtube.com/channel/UCpsCvcgYf1buPpwbe_g-b1g/about) Дата регистрации: 21 июн. 2017 г.
 * [*Малюта Скуратов*](https://www.youtube.com/channel/UCZSuuAApEK9m11s_6DvSd-g/about) Дата регистрации: 22 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
 * [*Maximmm*](https://www.youtube.com/channel/UC_Vndmxg_YLMUxT4q9xqXOA/about) Дата регистрации: 23 июн. 2017 г.
