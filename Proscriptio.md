@@ -114,6 +114,7 @@
 ####  24 октября 2017
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
 # Ноябрь 2017
+* [*WTFNickName lel*](https://www.youtube.com/channel/UC_Or8_XUvVe-6cvIzLerxKw/about) Дата регистрации: 4 нояб. 2017 г.
 * [*Blef*](https://www.youtube.com/channel/UCRHqSsO-rY3vCrKk6k4-lhA/about) Дата регистрации: 12 нояб. 2017 г.
 * [*Slonik Ky*](https://www.youtube.com/channel/UCPlrrqbBrLHRTUF8UOk3Lnw/about) Дата регистрации: 12 нояб. 2017 г.
 * *Секта Верующих В Выборы* Дата регистрации: 15 нояб. 2017 г.
