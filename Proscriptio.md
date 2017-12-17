@@ -18,6 +18,7 @@
 * [*Σεπτιμία Ζηνοβία*](https://www.youtube.com/channel/UCbvmsdmhKx8P0cvEJyf99qQ/about) Дата регистрации: 20 июн. 2017 г.
 #### 21-30 июня 2017
 * [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
+* [*Малюта Скуратов*](https://www.youtube.com/channel/UCZSuuAApEK9m11s_6DvSd-g/about) Дата регистрации: 22 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
@@ -61,6 +62,7 @@
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
 #### 17 июля 2017 
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
+* [*Tatarka*](https://www.youtube.com/channel/UCTIvHrtjebPlE4ByJp-aXwg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Шмалебрюх*](https://www.youtube.com/channel/UCYpjzWyh6ETD7OiEFg49Ywg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
@@ -69,6 +71,7 @@
 * [*Vincent Vega*](https://www.youtube.com/channel/UCmCBO3Kq0rKs0Gzaxj-QoqQ/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
+* [*Mister V*](https://www.youtube.com/channel/UCBQcbc5tiAjNMlI842V82WQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*snezhok_pirozhok*](https://www.youtube.com/channel/UCYyP_ELNaQHDL0vfPO1Z76w/about) Дата регистрации: 17 июл. 2017 г.
 * [*Можем Повторить*](https://www.youtube.com/channel/UCCoZgLm1ZRp6DTn-vOEhSrQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*Мамонтёнок Дима*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
