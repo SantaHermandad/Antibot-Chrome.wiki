@@ -89,6 +89,7 @@
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
 * [*Mister V*](https://www.youtube.com/channel/UCBQcbc5tiAjNMlI842V82WQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*snezhok_pirozhok*](https://www.youtube.com/channel/UCYyP_ELNaQHDL0vfPO1Z76w/about) Дата регистрации: 17 июл. 2017 г.
+* [*frankenshteyn*](https://www.youtube.com/channel/UCvEIonOUdZuRvbHhzXdIYxA/about) Дата регистрации: 17 июл. 2017 г.
 * [*Можем Повторить*](https://www.youtube.com/channel/UCCoZgLm1ZRp6DTn-vOEhSrQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*Мамонтёнок Дима*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Всемудрейший Кеша*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
