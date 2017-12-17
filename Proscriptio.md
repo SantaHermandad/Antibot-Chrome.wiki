@@ -67,7 +67,7 @@
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
 * [*political clown*](https://www.youtube.com/channel/UC6kpNYWqdWqYSvnyDJNsnKQ/about) Дата регистрации: 14 июл. 2017 г.
 * [*pustojbambuk*](https://www.youtube.com/channel/UCtMy9087eRrqoHeswgGOXBw/about) Дата регистрации: 15 июл. 2017 г.
-#### :exclamation: 17 июля 2017 :exclamation:
+#### 17 июля 2017 :exclamation:
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Tatarka*](https://www.youtube.com/channel/UCTIvHrtjebPlE4ByJp-aXwg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
