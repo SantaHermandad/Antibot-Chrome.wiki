@@ -21,15 +21,17 @@
 # Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
-* *lipovajagolova* Дата регистрации: 2 июл. 2017 г.
+* [*lipovajagolova*](https://www.youtube.com/channel/UCmTFYVQ_JUgeLXOCXOozxkg/about) Дата регистрации: 2 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
-* *populizmizi* Дата регистрации: 12 июл. 2017 г.
+* [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 #### 13 июля 2017
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
+* [*Белла Захарова*](https://www.youtube.com/channel/UCL15T1Ja3RB89f2ZotrKT1w/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
+* [*mistifejk*](https://www.youtube.com/channel/UCOxBrwJoeDgcWTAeVu546uA/about) Дата регистрации: 13 июл. 2017 г.
 * [*Farfengen*](https://www.youtube.com/channel/UCHMbLILknSU4uHOSqm_GYNQ/about) Дата регистрации: 13 июл. 2017 г.
 * *Иннах* Дата регистрации: 13 июл. 2017 г.
 * [*Бродяга Шатун*](https://www.youtube.com/channel/UCFTIHwfCiNzpeZGsFg2V0vg/about) Дата регистрации: 13 июл. 2017 г.
