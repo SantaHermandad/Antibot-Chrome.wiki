@@ -65,6 +65,7 @@
 * *ЧЕРЕПОВЕЦ* Дата регистрации: 13 июл. 2017 г.
 #### 14-17 июля 2017
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
+* [*political clown*](https://www.youtube.com/channel/UC6kpNYWqdWqYSvnyDJNsnKQ/about) Дата регистрации: 14 июл. 2017 г.
 * [*pustojbambuk*](https://www.youtube.com/channel/UCtMy9087eRrqoHeswgGOXBw/about) Дата регистрации: 15 июл. 2017 г.
 #### 17 июля 2017 
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
@@ -97,6 +98,7 @@
 * [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
 * [*Bender*](https://www.youtube.com/channel/UCaaukze59MjeMRRf9EXqnyw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Ашот Котов*](https://www.youtube.com/channel/UCKxJ8yMzySh09HO05CblG3A/about) Дата регистрации: 4 окт. 2017 г.
+* [*Sarang Moon Base*](https://www.youtube.com/channel/UC3MQ6ky-54kmxuG-O7wsHRw/about) Дата регистрации: 8 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
 * [*Зарубежный Мальборо*](https://www.youtube.com/channel/UC1YQN9KkLSglBCFEa0gGoAQ/about) Дата регистрации: 12 окт. 2017 г.
