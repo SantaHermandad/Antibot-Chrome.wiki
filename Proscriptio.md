@@ -13,7 +13,7 @@
 * [*Welcome to Cyprus*](https://www.youtube.com/channel/UC8_g1H_friPaOEHNbzw407Q/about) Дата регистрации: 20 июн. 2017 г.
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
-* *Отец Русской демократии* Дата регистрации: 21 июн. 2017 г.
+* [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
@@ -48,13 +48,18 @@
 #### 17 июля 2017**
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
+* [*Шмалебрюх*](https://www.youtube.com/channel/UCYpjzWyh6ETD7OiEFg49Ywg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Gucci*](https://www.youtube.com/channel/UC8N412h4lyMlfvbsCgjvL9Q/about) Дата регистрации: 17 июл. 2017 г.
 * [*Santamen*](https://www.youtube.com/channel/UCd_Wf0gX9-QJZhYfN7YMOoQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*Variant*](https://www.youtube.com/channel/UCGdVGqchxEUwLTB53LOrflg/about) Дата регистрации: 17 июл. 2017 г.
+* [*Vincent Vega*](https://www.youtube.com/channel/UCmCBO3Kq0rKs0Gzaxj-QoqQ/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
+* [*Можем Повторить*](https://www.youtube.com/channel/UCCoZgLm1ZRp6DTn-vOEhSrQ/about) Дата регистрации: 17 июл. 2017 г.
+* [*Подарите Линзы Гуччи*](https://www.youtube.com/channel/UChsD1_ybil2BjW0jeTxzq6g/about) Дата регистрации: 17 июл. 2017 г.
 * [*ПростоЛось*](https://www.youtube.com/channel/UCprQijityIxFus-A57innTw/about) Дата регистрации: 17 июл. 2017 г.
 # Август 2017
+* [*Дол Гулдур*](https://www.youtube.com/channel/UCthKADvXO8Clwx9QBRlmLLg/about) Дата регистрации: 1 авг. 2017 г.
 * [*Игорь Сергеев*](https://www.youtube.com/channel/UCx_y40DbL4SGnWSJrtjIASA/about) Дата регистрации: 25 авг. 2017 г.
 # Сентябрь 2017
 * *[Nikitos](https://www.youtube.com/channel/UCXoZmMN1dVjv4q9y27WsU8Q/about)* Дата регистрации: 1 сент. 2017 г.
@@ -63,6 +68,7 @@
 * [*MDK*](https://www.youtube.com/channel/UCBxQNM_BTQfGeLioHid83vw/about) Дата регистрации: 19 сент. 2017 г
 # Октябрь 2017
 * [*Вася Новиков*](https://www.youtube.com/channel/UCl4QTlBxaQ_o5EbonNz9Yxw/about) Дата регистрации: 2 окт. 2017 г.
+* [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
 * *Ашот Котов* Дата регистрации: 4 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
