@@ -108,7 +108,7 @@
 * *[V V](https://www.youtube.com/channel/UCE71au6pB-tyhl2WKQnPpOw/about)* Дата регистрации: 20 окт. 2017 г. 
 * *[Даниил ТефФфтель](https://www.youtube.com/channel/UCWuVz-K3QdIp5JtDCW-pX3A/about)* Дата регистрации: 20 окт. 2017 г.
 * *[Славик КПСС](https://www.youtube.com/channel/UCFiMWUZ_etdjLo4pQEcKe_g/about)* Дата регистрации: 20 окт. 2017 г.
-***
+###  24 октября 2017
 * *Андрей Петров* Дата регистрации: 24 окт. 2017 г.
 # Ноябрь 2017
 * [*Blef*](https://www.youtube.com/channel/UCRHqSsO-rY3vCrKk6k4-lhA/about) Дата регистрации: 12 нояб. 2017 г.
