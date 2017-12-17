@@ -45,7 +45,7 @@
 * *ЧЕРЕПОВЕЦ* Дата регистрации: 13 июл. 2017 г.
 #### 14 июля 2017
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
-#### 17 июля 2017**
+#### 17 июля 2017 
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Шмалебрюх*](https://www.youtube.com/channel/UCYpjzWyh6ETD7OiEFg49Ywg/about) Дата регистрации: 17 июл. 2017 г.
