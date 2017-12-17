@@ -20,6 +20,7 @@
 * [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
 * [*Малюта Скуратов*](https://www.youtube.com/channel/UCZSuuAApEK9m11s_6DvSd-g/about) Дата регистрации: 22 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
+* [*Maximmm*](https://www.youtube.com/channel/UC_Vndmxg_YLMUxT4q9xqXOA/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
