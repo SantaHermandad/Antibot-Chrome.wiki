@@ -10,7 +10,7 @@
 * [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * [*AkcentOne*](https://www.youtube.com/channel/UCQnqnzIyL4zX-tJdcALy8oQ/about) Дата регистрации: 10 июн. 2017 г.
 * [*Джедай Новой Республики*](https://www.youtube.com/channel/UCTY9Q6V5NZy_DddcKo7uoOQ/about) Дата регистрации: 11 июн. 2017 г.
-#### 20 июня 2017
+#### :exclamation: 20 июня 2017
 * [*Welcome to Cyprus*](https://www.youtube.com/channel/UC8_g1H_friPaOEHNbzw407Q/about) Дата регистрации: 20 июн. 2017 г.
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
@@ -40,7 +40,7 @@
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 * [*sorvigolova*](https://www.youtube.com/channel/UCeUFAkB6BGOutJFJ5m0ffQg/about) Дата регистрации: 10 июл. 2017 г.
-#### 13 июля 2017
+#### :exclamation: 13 июля 2017
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Alex Analnii*](https://www.youtube.com/channel/UCJvHxp111jwrPHZyOQPDREw/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
@@ -67,7 +67,7 @@
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
 * [*political clown*](https://www.youtube.com/channel/UC6kpNYWqdWqYSvnyDJNsnKQ/about) Дата регистрации: 14 июл. 2017 г.
 * [*pustojbambuk*](https://www.youtube.com/channel/UCtMy9087eRrqoHeswgGOXBw/about) Дата регистрации: 15 июл. 2017 г.
-#### 17 июля 2017 
+#### :exclamation: 17 июля 2017 
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Tatarka*](https://www.youtube.com/channel/UCTIvHrtjebPlE4ByJp-aXwg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
