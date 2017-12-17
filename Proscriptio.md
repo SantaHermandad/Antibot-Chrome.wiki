@@ -16,6 +16,7 @@
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
 * [*Лимонадный Джо*](https://www.youtube.com/channel/UClrNBaauJlkSMxXSoOp7aQw/about) Дата регистрации: 20 июн. 2017 г.
 * [*Σεπτιμία Ζηνοβία*](https://www.youtube.com/channel/UCbvmsdmhKx8P0cvEJyf99qQ/about) Дата регистрации: 20 июн. 2017 г.
+* [*Сергей Любимов*](https://www.youtube.com/channel/UCEru1XWBZFb6e5Dxh9GDsBw/about) Дата регистрации: 20 июн. 2017 г.
 #### 21-30 июня 2017
 * [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
 * [*Малюта Скуратов*](https://www.youtube.com/channel/UCZSuuAApEK9m11s_6DvSd-g/about) Дата регистрации: 22 июн. 2017 г.
@@ -62,8 +63,9 @@
 * *ПАЧЕТНЫЙ ПАЛАТЕНЧИК* Дата регистрации: 13 июл. 2017 г.
 * *FAUST* Дата регистрации: 13 июл. 2017 г.
 * *ЧЕРЕПОВЕЦ* Дата регистрации: 13 июл. 2017 г.
-#### 14 июля 2017
+#### 14-17 июля 2017
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
+* [*pustojbambuk*](https://www.youtube.com/channel/UCtMy9087eRrqoHeswgGOXBw/about) Дата регистрации: 15 июл. 2017 г.
 #### 17 июля 2017 
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Tatarka*](https://www.youtube.com/channel/UCTIvHrtjebPlE4ByJp-aXwg/about) Дата регистрации: 17 июл. 2017 г.
