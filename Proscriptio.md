@@ -10,10 +10,13 @@
 * [*Inkixjet Ini*](https://www.youtube.com/channel/UCndVY5WqGyYt5tdbKM85q5g/about) Дата регистрации: 3 июн. 2017 г.
 * [*AkcentOne*](https://www.youtube.com/channel/UCQnqnzIyL4zX-tJdcALy8oQ/about) Дата регистрации: 10 июн. 2017 г.
 * [*Джедай Новой Республики*](https://www.youtube.com/channel/UCTY9Q6V5NZy_DddcKo7uoOQ/about) Дата регистрации: 11 июн. 2017 г.
+#### 20 июня 2017
 * [*Welcome to Cyprus*](https://www.youtube.com/channel/UC8_g1H_friPaOEHNbzw407Q/about) Дата регистрации: 20 июн. 2017 г.
 * *Зорге Рихард* Дата регистрации: 20 июн. 2017 г.
 * *Павел Родькин* Дата регистрации: 20 июн. 2017 г.
 * [*Лимонадный Джо*](https://www.youtube.com/channel/UClrNBaauJlkSMxXSoOp7aQw/about) Дата регистрации: 20 июн. 2017 г.
+* [*Σεπτιμία Ζηνοβία*](https://www.youtube.com/channel/UCbvmsdmhKx8P0cvEJyf99qQ/about) Дата регистрации: 20 июн. 2017 г.
+#### 21-30 июня 2017
 * [*Отец Русской демократии*](https://www.youtube.com/channel/UCCvQU_jbBFC62u3Gngqm07A/about) Дата регистрации: 21 июн. 2017 г.
 * [*lol wut*](https://www.youtube.com/channel/UCdS91m7LaB5lfo2UL1I954A/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
@@ -21,9 +24,12 @@
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
 # Июль 2017
 * *Дурилка Картонная* Дата регистрации: 1 июл. 2017 г.
+#### 2 июля 2017
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 * [*lipovajagolova*](https://www.youtube.com/channel/UCmTFYVQ_JUgeLXOCXOozxkg/about) Дата регистрации: 2 июл. 2017 г.
+* [*kachajprava*](https://www.youtube.com/channel/UCWm-D4s8LfEYsFO0d9n_46A/about) Дата регистрации: 2 июл. 2017 г.
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
+#### 4-7 июля 2017
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
@@ -34,6 +40,7 @@
 * [*Белла Захарова*](https://www.youtube.com/channel/UCL15T1Ja3RB89f2ZotrKT1w/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
 * [*mistifejk*](https://www.youtube.com/channel/UCOxBrwJoeDgcWTAeVu546uA/about) Дата регистрации: 13 июл. 2017 г.
+* [*koz'mabdi*](https://www.youtube.com/channel/UCyLHPMdYbsiszrPhWyJOhfw/about) Дата регистрации: 13 июл. 2017 г.
 * [*Farfengen*](https://www.youtube.com/channel/UCHMbLILknSU4uHOSqm_GYNQ/about) Дата регистрации: 13 июл. 2017 г.
 * *Иннах* Дата регистрации: 13 июл. 2017 г.
 * [*Бродяга Шатун*](https://www.youtube.com/channel/UCFTIHwfCiNzpeZGsFg2V0vg/about) Дата регистрации: 13 июл. 2017 г.
@@ -64,6 +71,7 @@
 * [*Мамонтёнок Дима*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Подарите Линзы Гуччи*](https://www.youtube.com/channel/UChsD1_ybil2BjW0jeTxzq6g/about) Дата регистрации: 17 июл. 2017 г.
 * [*ПростоЛось*](https://www.youtube.com/channel/UCprQijityIxFus-A57innTw/about) Дата регистрации: 17 июл. 2017 г.
+* [*Mihailbrat*](https://www.youtube.com/channel/UCzkTM6Q2Uao43QVYx8fPqAA/about) Дата регистрации: 17 июл. 2017 г.
 # Август 2017
 * [*Дол Гулдур*](https://www.youtube.com/channel/UCthKADvXO8Clwx9QBRlmLLg/about) Дата регистрации: 1 авг. 2017 г.
 * [*Игорь Сергеев*](https://www.youtube.com/channel/UCx_y40DbL4SGnWSJrtjIASA/about) Дата регистрации: 25 авг. 2017 г.
