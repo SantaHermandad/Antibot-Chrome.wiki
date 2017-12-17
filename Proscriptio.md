@@ -49,6 +49,7 @@
 #### 13 июля 2017 :exclamation::exclamation:
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Alex Analnii*](https://www.youtube.com/channel/UCJvHxp111jwrPHZyOQPDREw/about) Дата регистрации: 13 июл. 2017 г.
+* [*OxiSoboleva*](https://www.youtube.com/channel/UCnIyfivQRLymIZhGBIjzC2A/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Белла Захарова*](https://www.youtube.com/channel/UCL15T1Ja3RB89f2ZotrKT1w/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
