@@ -28,6 +28,7 @@
 * [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 #### 13 июля 2017
 * [*Slavni Obzor*](https://www.youtube.com/channel/UCIuHcQBedGZiQWxzCWUaHsQ/about) Дата регистрации: 13 июл. 2017 г.
+* [*Alex Analnii*](https://www.youtube.com/channel/UCJvHxp111jwrPHZyOQPDREw/about) Дата регистрации: 13 июл. 2017 г.
 * [*Эллина Сергеева*](https://www.youtube.com/channel/UCmfGtxDcxf8njBzNJeDwfhQ/about) Дата регистрации: 13 июл. 2017 г.
 * [*Белла Захарова*](https://www.youtube.com/channel/UCL15T1Ja3RB89f2ZotrKT1w/about) Дата регистрации: 13 июл. 2017 г.
 * *aamjajnen* Дата регистрации: 13 июл. 2017 г.
@@ -38,6 +39,7 @@
 * *Сальные Слезы* Дата регистрации: 13 июл. 2017 г.
 * [*Красота Момента*](https://www.youtube.com/channel/UCW28lWDFE9DsEYmcVSmuMrQ/about) Дата регистрации: 13 июл. 2017 г.
 * *Free CHEESe* Дата регистрации: 13 июл. 2017 г.
+* [*Николай ШУСТРЫЙ*](https://www.youtube.com/channel/UC7GFtdx86RjyRxFptEzdaPw/about) Дата регистрации: 13 июл. 2017 г.
 * *Вовсе НЕ Разин* Дата регистрации: 13 июл. 2017 г.
 * *ОСТЕРЕГАЙТЕСЬ НавальТРОНОВ* Дата регистрации: 13 июл. 2017 г.
 * *ПАЧЕТНЫЙ ПАЛАТЕНЧИК* Дата регистрации: 13 июл. 2017 г.
