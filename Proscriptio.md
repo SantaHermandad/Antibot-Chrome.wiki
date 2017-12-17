@@ -95,6 +95,7 @@
 # Октябрь 2017
 * [*Вася Новиков*](https://www.youtube.com/channel/UCl4QTlBxaQ_o5EbonNz9Yxw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
+* [*Bender*](https://www.youtube.com/channel/UCaaukze59MjeMRRf9EXqnyw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Ашот Котов*](https://www.youtube.com/channel/UCKxJ8yMzySh09HO05CblG3A/about) Дата регистрации: 4 окт. 2017 г.
 * *Meta Veta* Дата регистрации: 9 окт. 2017 г.
 * [*Happy swinger*](https://www.youtube.com/channel/UCvUC27deHyuARto-W8qIHnQ/about) Дата регистрации: 10 окт. 2017 г.
