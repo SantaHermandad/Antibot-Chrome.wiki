@@ -26,6 +26,7 @@
 * [*Maximmm*](https://www.youtube.com/channel/UC_Vndmxg_YLMUxT4q9xqXOA/about) Дата регистрации: 23 июн. 2017 г.
 * [*BORIS*](https://www.youtube.com/channel/UCotG-LFGCUG5MeYtNa-oSbQ/about) Дата регистрации: 25 июн. 2017 г.
 * [*Коля Горный*](https://www.youtube.com/channel/UCYzT3h_AcjYHVP4xlU_dBPw/about) Дата регистрации: 25 июн. 2017 г.
+* [*blueberries*](https://www.youtube.com/channel/UC1w6jfR3kIDOIRsrVoz-FPw/about) Дата регистрации: 25 июн. 2017 г.
 * *Коллектор* Дата регистрации: 30 июн. 2017 г.
 * [*Holly Trolly*](https://www.youtube.com/channel/UCXJpRdMXedMWlkM5nhTIJ2Q/about) Дата регистрации: 30 июн. 2017 г.
 * [*Mad Deer*](https://www.youtube.com/channel/UCPHZfQOSL6k__AVbhKmFQrA/about) Дата регистрации: 30 июн. 2017 г.
@@ -71,7 +72,7 @@
 * *Адмирал Качан* Дата регистрации: 14 июл. 2017 г.
 * [*political clown*](https://www.youtube.com/channel/UC6kpNYWqdWqYSvnyDJNsnKQ/about) Дата регистрации: 14 июл. 2017 г.
 * [*pustojbambuk*](https://www.youtube.com/channel/UCtMy9087eRrqoHeswgGOXBw/about) Дата регистрации: 15 июл. 2017 г.
-#### 17 июля 2017 :exclamation:
+#### 17 июля 2017 :exclamation::exclamation:
 * [*Papashka*](https://www.youtube.com/channel/UCWp6JhyLrg7RNnxI408Yd_g/about) Дата регистрации: 17 июл. 2017 г.
 * [*Tatarka*](https://www.youtube.com/channel/UCTIvHrtjebPlE4ByJp-aXwg/about) Дата регистрации: 17 июл. 2017 г.
 * [*Термос*](https://www.youtube.com/channel/UCzqTsBwCitrQVYJqOe2Potw/about) Дата регистрации: 17 июл. 2017 г.
@@ -86,6 +87,7 @@
 * [*snezhok_pirozhok*](https://www.youtube.com/channel/UCYyP_ELNaQHDL0vfPO1Z76w/about) Дата регистрации: 17 июл. 2017 г.
 * [*Можем Повторить*](https://www.youtube.com/channel/UCCoZgLm1ZRp6DTn-vOEhSrQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*Мамонтёнок Дима*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
+* [*Всемудрейший Кеша*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Подарите Линзы Гуччи*](https://www.youtube.com/channel/UChsD1_ybil2BjW0jeTxzq6g/about) Дата регистрации: 17 июл. 2017 г.
 * [*ПростоЛось*](https://www.youtube.com/channel/UCprQijityIxFus-A57innTw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Mihailbrat*](https://www.youtube.com/channel/UCzkTM6Q2Uao43QVYx8fPqAA/about) Дата регистрации: 17 июл. 2017 г.
