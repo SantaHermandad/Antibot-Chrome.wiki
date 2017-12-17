@@ -95,6 +95,7 @@
 * *Mariana Larionova* Дата регистрации: 2 сент. 2017 г.
 * *виртуоз* Дата регистрации: 7 сент. 2017 г.
 * [*MDK*](https://www.youtube.com/channel/UCBxQNM_BTQfGeLioHid83vw/about) Дата регистрации: 19 сент. 2017 г
+* [*Тупин успешный бизНАСмен*](https://www.youtube.com/channel/UCm5ikDGGqLYMgkFS_0bmTZQ/about) Дата регистрации: 28 сент. 2017 г.
 # Октябрь 2017
 * [*Вася Новиков*](https://www.youtube.com/channel/UCl4QTlBxaQ_o5EbonNz9Yxw/about) Дата регистрации: 2 окт. 2017 г.
 * [*Усатый Нянь*](https://www.youtube.com/channel/UCvjsja2185mlbMLkiQFRKuQ/about) Дата регистрации: 2 окт. 2017 г.
