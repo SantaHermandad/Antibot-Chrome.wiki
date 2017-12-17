@@ -31,6 +31,7 @@
 * [*KehrriBrehdshou*](https://www.youtube.com/channel/UCiG9AuvLDVTpfBRUXI5et2g/about) Дата регистрации: 2 июл. 2017 г.
 #### 4-7 июля 2017
 * *Samuel* Дата регистрации: 4 июл. 2017 г.
+* [*Стивен Кинг*](https://www.youtube.com/channel/UCnwA9JJe0_BolKy-OH1avUQ/about) Дата регистрации: 5 июл. 2017 г.
 * *rodomiz* Дата регистрации: 7 июл. 2017 г.
 * [*populizmizi*](https://www.youtube.com/channel/UC8uSNzwdMtivyt9p2OE2CVQ/about) Дата регистрации: 12 июл. 2017 г.
 #### 13 июля 2017
@@ -42,6 +43,7 @@
 * [*mistifejk*](https://www.youtube.com/channel/UCOxBrwJoeDgcWTAeVu546uA/about) Дата регистрации: 13 июл. 2017 г.
 * [*koz'mabdi*](https://www.youtube.com/channel/UCyLHPMdYbsiszrPhWyJOhfw/about) Дата регистрации: 13 июл. 2017 г.
 * [*Farfengen*](https://www.youtube.com/channel/UCHMbLILknSU4uHOSqm_GYNQ/about) Дата регистрации: 13 июл. 2017 г.
+* [*your hero UOLDO*](https://www.youtube.com/channel/UC89r-jjw2QVEwtGMuE9PJCw/about) Дата регистрации: 13 июл. 2017 г.
 * *Иннах* Дата регистрации: 13 июл. 2017 г.
 * [*Бродяга Шатун*](https://www.youtube.com/channel/UCFTIHwfCiNzpeZGsFg2V0vg/about) Дата регистрации: 13 июл. 2017 г.
 * *Сальные Слезы* Дата регистрации: 13 июл. 2017 г.
@@ -67,6 +69,7 @@
 * [*Vincent Vega*](https://www.youtube.com/channel/UCmCBO3Kq0rKs0Gzaxj-QoqQ/about) Дата регистрации: 17 июл. 2017 г.
 * *No Name*  Дата регистрации: 17 июл. 2017 г.
 * *Speed like* Дата регистрации: 17 июл. 2017 г.
+* [*snezhok_pirozhok*](https://www.youtube.com/channel/UCYyP_ELNaQHDL0vfPO1Z76w/about) Дата регистрации: 17 июл. 2017 г.
 * [*Можем Повторить*](https://www.youtube.com/channel/UCCoZgLm1ZRp6DTn-vOEhSrQ/about) Дата регистрации: 17 июл. 2017 г.
 * [*Мамонтёнок Дима*](https://www.youtube.com/channel/UC2K8XfSqfiWeczPtVITNpBw/about) Дата регистрации: 17 июл. 2017 г.
 * [*Подарите Линзы Гуччи*](https://www.youtube.com/channel/UChsD1_ybil2BjW0jeTxzq6g/about) Дата регистрации: 17 июл. 2017 г.
