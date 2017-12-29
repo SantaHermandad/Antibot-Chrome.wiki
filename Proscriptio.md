@@ -127,7 +127,7 @@
 * [*WTFNickName lel*](https://www.youtube.com/channel/UC_Or8_XUvVe-6cvIzLerxKw/about) Дата регистрации: 4 нояб. 2017 г.
 * [*Blef*](https://www.youtube.com/channel/UCRHqSsO-rY3vCrKk6k4-lhA/about) Дата регистрации: 12 нояб. 2017 г.
 * [*Slonik Ky*](https://www.youtube.com/channel/UCPlrrqbBrLHRTUF8UOk3Lnw/about) Дата регистрации: 12 нояб. 2017 г.
-* *Секта Верующих В Выборы* Дата регистрации: 15 нояб. 2017 г.
+* [*Секта Верующих В Бойкот*](https://www.youtube.com/channel/UCgpHvrNH9bNcMbfD7dNLBNQ) Дата регистрации: 15 нояб. 2017 г.
 * *Судья Дредд* Дата регистрации: 19 нояб. 2017 г.
 * *Славик Карелин* Дата регистрации: 19 нояб. 2017 г.
 * [*Незнайка Российский*](https://www.youtube.com/channel/UCumdZ4jqLKuO8LLnqH72jwg/about) Дата регистрации: 20 нояб. 2017 г.
